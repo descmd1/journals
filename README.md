@@ -1,3 +1,6 @@
+
+# jornal
+
 # NigJournal - Nigerian Academic Publishing Platform
 
 ## Overview
@@ -277,3 +280,6 @@ For support or questions:
 **Built with ❤️ for Nigerian Academia**
 
 *Making quality academic publishing accessible and affordable for Nigerian researchers and institutions.*
+924cacd (jornal project)
+# journals
+03daaaf3103e66ed49dd32bd487f94cbf0b18cac
